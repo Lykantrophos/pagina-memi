@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MEMI UMSS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <img src="img/logo-memi.jpg" alt="Logo MEMI" class="logo">
+    <h1>"Centro de Mejoramiento de la Enseñanza de la Matemática y la Informática"</h1>
+    <label for="menu-toggle" class="menu-btn">☰</label>
+    <img src="img/logo-fcyt.png" alt="Logo Facultad de Tecnología UMSS" class="logo">
+  </header>
+
+  <input type="checkbox" id="menu-toggle">
+  
+  <nav>
+    <ul class="main-nav-list">
+        <li><a href="mision-vision-valores.html">Misión</a></li>
+        <li><a href="mision-vision-valores.html">Visión</a></li>
+        <li><a href="mision-vision-valores.html">Valores</a></li>
+        
+        <li class="submenu"> 
+            <input type="checkbox" id="acerca-toggle" class="submenu-check">
+            
+            <label for="acerca-toggle" class="submenu-toggle">Acerca de</label>
+            
+            <ul class="submenu-items"> 
+                <li><a href="antecedentes.html">Antecedentes</a></li>
+                <li><a href="organigrama.html">Organigrama</a></li>
+                <li><a href="autoridades.html">Autoridades</a></li>
+            </ul>
+        </li>
+        
+        <li><a href="cursos-seminarios.html">Cursos / Seminarios</a></li>
+        <li><a href="publicaciones.html">Publicaciones</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="disculpe.html">ICPC UMSS</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <div class="carrusel">
+    <input type="radio" name="slide" id="s1" checked>
+    <input type="radio" name="slide" id="s2">
+    <input type="radio" name="slide" id="s3">
+
+    <div class="slides">
+      <img src="img/memiFrente.jpg" id="img1" alt="Aviso 1">
+      <img src="aviso2.jpg" id="img2" alt="Aviso 2">
+      <img src="aviso3.jpg" id="img3" alt="Aviso 3">
+    </div>
+
+    <div class="nav-carrusel">
+      <label for="s1"></label>
+      <label for="s2"></label>
+      <label for="s3"></label>
+    </div>
+  </div>
+
+  <div class="bienvenida">
+    <h2>Bienvenidos al MEMI UMSS</h2>
+    <p>
+      El Centro de Mejoramiento de la Enseñanza de la Matemática y la Informática (MEMI) 
+      trabaja para fortalecer la formación académica y tecnológica en la Facultad de Ciencias y Tecnología.
+    </p>
+    <p>
+      Explora nuestro menú para conocer más sobre nuestra misión, visión, valores, antecedentes, cursos y servicios.
+    </p>
+  </div>
+
+  <footer>
+    <p>Contacto: <a href="mailto:contacto@memi.umss.bo">contacto@memi.umss.bo</a></p>
+    <p>
+      <a href="https://www.facebook.com/memiumss/?locale=es_LA" target="_blank">Facebook</a> |
+      <a href="http://www.fcyt.umss.edu.bo/" target="_blank">Web FCyT</a>
+    </p>
+  </footer>
+
+</body>
+</html>
+
